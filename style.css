@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    text-align: center;
+}
+
+.header{
+    background-color: rgba(0, 0, 0, 0.793);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    
+}
+
+.header h2{
+    margin-bottom: 10px;
+}
+
+.nav{
+   list-style: none;
+   margin-top: 30px;
+}
+
+.nav li{
+    display: inline;
+    margin-right: 20px;
+}
+
+.nav li a{
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.nav li a:hover{
+  background-color: rgb(6, 193, 130);
+  color: black; 
+  transform: scale(1.1);
+  padding: 10px;
+}
+
+.content{
+    text-align: center;
+    background-color: aliceblue;
+    padding: 20px;
+    animation: fadeUp 1s ease forwards;
+
+}
+
+.content h3{
+    margin-bottom: 10px;
+}
+
+.content img{
+    width: 180px;
+    height: 200px;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    opacity: 0;
+    animation: fadeUp 1s ease forwards;
+}
+
+.skills{
+    background-color: rgba(243, 236, 224, 0.596);
+    padding: 20px;
+    margin-bottom: 20px;    
+}
+
+.skills ul{
+    list-style: none;
+    margin-top: 20px;
+}
+
+.skills ul li{
+    background-color: whitesmoke;
+    display: inline-block;
+    margin-right: 20px;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+
+}
+
+.project{
+    display: inline-block;
+    vertical-align: top; 
+    width: 250px; 
+    min-height: 130px; 
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+}
+
+
+.info{
+    margin-top: 20px;
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.footer{
+    background-color: rgba(0, 0, 0, 0.793);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
